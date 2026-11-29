@@ -21,11 +21,26 @@ num = 12
 
 
 # Count how many factors 20 has.
-num = 20
-count = 0
+# num = 20
+# count = 0
+
+# for i in range(1, num + 1):
+#     if num % i == 0:
+#         count += 1
+
+# print("Total factors:", count)
+
+
+
+
+
+
+# Find the sum of factors of 10.
+num = 10
+total = 0
 
 for i in range(1, num + 1):
     if num % i == 0:
-        count += 1
+        total += i
 
-print("Total factors:", count)
+print("Sum of factors:", total)
