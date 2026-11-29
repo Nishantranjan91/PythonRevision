@@ -36,11 +36,28 @@ num = 12
 
 
 # Find the sum of factors of 10.
-num = 10
-total = 0
+# num = 10
+# total = 0
+
+# for i in range(1, num + 1):
+#     if num % i == 0:
+#         total += i
+
+# print("Sum of factors:", total)
+
+
+
+
+
+# A prime number has exactly two factors: 1 and itself.
+num = 7
+count = 0
 
 for i in range(1, num + 1):
     if num % i == 0:
-        total += i
+        count += 1
 
-print("Sum of factors:", total)
+if count == 2:
+    print("Prime Number")
+else:
+    print("Not a Prime Number")
