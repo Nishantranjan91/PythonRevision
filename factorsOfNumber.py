@@ -50,14 +50,27 @@ num = 12
 
 
 # A prime number has exactly two factors: 1 and itself.
-num = 7
-count = 0
+# num = 7
+# count = 0
 
-for i in range(1, num + 1):
-    if num % i == 0:
-        count += 1
+# for i in range(1, num + 1):
+#     if num % i == 0:
+#         count += 1
 
-if count == 2:
-    print("Prime Number")
-else:
-    print("Not a Prime Number")
+# if count == 2:
+#     print("Prime Number")
+# else:
+#     print("Not a Prime Number")
+
+
+
+
+
+
+# Find common factors of 12 and 18.
+num1 = 12
+num2 = 18
+
+for i in range(1, min(num1, num2) + 1):
+    if num1 % i == 0 and num2 % i == 0:
+        print(i)
