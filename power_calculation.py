@@ -23,9 +23,25 @@
 
 # Calculate power using pow()
 
-base = int(input("Enter base: "))
-exponent = int(input("Enter exponent: "))
+# base = int(input("Enter base: "))
+# exponent = int(input("Enter exponent: "))
 
-result = pow(base, exponent)
+# result = pow(base, exponent)
+
+# print("Power:", result)
+
+
+
+
+
+# Calculate power using a for loop
+
+base = 2
+exponent = 5
+
+result = 1
+
+for i in range(exponent):
+    result = result * base
 
 print("Power:", result)
