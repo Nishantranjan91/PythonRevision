@@ -75,12 +75,33 @@
 
 # Calculate power using recursion
 
-def calculate_power(base, exponent):
+# def calculate_power(base, exponent):
+
+#     if exponent == 0:
+#         return 1
+
+#     return base * calculate_power(base, exponent - 1)
+
+
+# print(calculate_power(2, 5))
+
+
+
+
+
+# Calculate power using the exponentiation by squaring method
+
+def fast_power(base, exponent):
 
     if exponent == 0:
         return 1
 
-    return base * calculate_power(base, exponent - 1)
+    if exponent % 2 == 0:
+        half = fast_power(base, exponent // 2)
+        return half * half
+
+    else:
+        return base * fast_power(base, exponent - 1)
 
 
-print(calculate_power(2, 5))
+print("Result:", fast_power(2, 10))
