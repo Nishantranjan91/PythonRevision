@@ -52,18 +52,35 @@
 
 # Calculate power using a function
 
+# def calculate_power(base, exponent):
+#     result = 1
+
+#     for i in range(exponent):
+#         result *= base
+
+#     return result
+
+
+# base = int(input("Enter base: "))
+# exponent = int(input("Enter exponent: "))
+
+# answer = calculate_power(base, exponent)
+
+# print("Power:", answer)
+
+
+
+
+
+
+# Calculate power using recursion
+
 def calculate_power(base, exponent):
-    result = 1
 
-    for i in range(exponent):
-        result *= base
+    if exponent == 0:
+        return 1
 
-    return result
+    return base * calculate_power(base, exponent - 1)
 
 
-base = int(input("Enter base: "))
-exponent = int(input("Enter exponent: "))
-
-answer = calculate_power(base, exponent)
-
-print("Power:", answer)
+print(calculate_power(2, 5))
