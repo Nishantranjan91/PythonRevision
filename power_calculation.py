@@ -10,9 +10,22 @@
 
 # Write a Python program to calculate the power of a number.
 
-base = 2
-exponent = 3
+# base = 2
+# exponent = 3
 
-result = base ** exponent
+# result = base ** exponent
 
-print("Result:", result)
+# print("Result:", result)
+
+
+
+
+
+# Calculate power using pow()
+
+base = int(input("Enter base: "))
+exponent = int(input("Enter exponent: "))
+
+result = pow(base, exponent)
+
+print("Power:", result)
