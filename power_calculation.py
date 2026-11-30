@@ -36,12 +36,34 @@
 
 # Calculate power using a for loop
 
-base = 2
-exponent = 5
+# base = 2
+# exponent = 5
 
-result = 1
+# result = 1
 
-for i in range(exponent):
-    result = result * base
+# for i in range(exponent):
+#     result = result * base
 
-print("Power:", result)
+# print("Power:", result)
+
+
+
+
+
+# Calculate power using a function
+
+def calculate_power(base, exponent):
+    result = 1
+
+    for i in range(exponent):
+        result *= base
+
+    return result
+
+
+base = int(input("Enter base: "))
+exponent = int(input("Enter exponent: "))
+
+answer = calculate_power(base, exponent)
+
+print("Power:", answer)
