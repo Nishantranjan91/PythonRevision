@@ -1,7 +1,18 @@
-a = int(input("provide a number: "))
-b = int(input("provide the exponent: "))
-power = a
-for i in range(b-1):
-    power = power*a
-print(f"{power}")    
+# a = int(input("provide a number: "))
+# b = int(input("provide the exponent: "))
+# power = a
+# for i in range(b-1):
+#     power = power*a
+# print(f"{power}")    
     
+
+
+
+# Write a Python program to calculate the power of a number.
+
+base = 2
+exponent = 3
+
+result = base ** exponent
+
+print("Result:", result)
