@@ -28,16 +28,35 @@
 
 
 # Employee Salary Calculation
-def employee_salary(name, basic_salary, bonus):
-    total_salary = basic_salary + bonus
+# def employee_salary(name, basic_salary, bonus):
+#     total_salary = basic_salary + bonus
 
-    print("Employee Name:", name)
-    print("Basic Salary:", basic_salary)
-    print("Bonus:", bonus)
-    print("Total Salary:", total_salary)
+#     print("Employee Name:", name)
+#     print("Basic Salary:", basic_salary)
+#     print("Bonus:", bonus)
+#     print("Total Salary:", total_salary)
 
-employee_salary(
-    name="Nishant",
-    basic_salary=25000,
-    bonus=5000
+# employee_salary(
+#     name="Nishant",
+#     basic_salary=25000,
+#     bonus=5000
+# )
+
+
+
+
+
+# Product Bill Calculator
+def product_bill(product, price, quantity):
+    total = price * quantity
+
+    print("Product:", product)
+    print("Price:", price)
+    print("Quantity:", quantity)
+    print("Total Bill:", total)
+
+product_bill(
+    product="Laptop",
+    price=50000,
+    quantity=2
 )
