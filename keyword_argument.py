@@ -18,8 +18,26 @@
 
 
 # Calculate the sum of two numbers
-def addition(a, b):
-    result = a + b
-    print("Sum:", result)
+# def addition(a, b):
+#     result = a + b
+#     print("Sum:", result)
 
-addition(a=10, b=20)
+# addition(a=10, b=20)
+
+
+
+
+# Employee Salary Calculation
+def employee_salary(name, basic_salary, bonus):
+    total_salary = basic_salary + bonus
+
+    print("Employee Name:", name)
+    print("Basic Salary:", basic_salary)
+    print("Bonus:", bonus)
+    print("Total Salary:", total_salary)
+
+employee_salary(
+    name="Nishant",
+    basic_salary=25000,
+    bonus=5000
+)
