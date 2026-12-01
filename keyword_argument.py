@@ -47,16 +47,48 @@
 
 
 # Product Bill Calculator
-def product_bill(product, price, quantity):
-    total = price * quantity
+# def product_bill(product, price, quantity):
+#     total = price * quantity
 
-    print("Product:", product)
-    print("Price:", price)
-    print("Quantity:", quantity)
-    print("Total Bill:", total)
+#     print("Product:", product)
+#     print("Price:", price)
+#     print("Quantity:", quantity)
+#     print("Total Bill:", total)
 
-product_bill(
-    product="Laptop",
-    price=50000,
-    quantity=2
+# product_bill(
+#     product="Laptop",
+#     price=50000,
+#     quantity=2
+# )
+
+
+
+
+
+# Student Result Management System
+def student_result(name, python, java, sql):
+
+    total = python + java + sql
+    percentage = total / 3
+
+    if percentage >= 80:
+        grade = "A"
+    elif percentage >= 60:
+        grade = "B"
+    elif percentage >= 40:
+        grade = "C"
+    else:
+        grade = "Fail"
+
+    print("Student:", name)
+    print("Total Marks:", total)
+    print("Percentage:", percentage)
+    print("Grade:", grade)
+
+
+student_result(
+    name="Rahul",
+    python=85,
+    java=75,
+    sql=90
 )
