@@ -66,29 +66,56 @@
 
 
 # Student Result Management System
-def student_result(name, python, java, sql):
+# def student_result(name, python, java, sql):
 
-    total = python + java + sql
-    percentage = total / 3
+#     total = python + java + sql
+#     percentage = total / 3
 
-    if percentage >= 80:
-        grade = "A"
-    elif percentage >= 60:
-        grade = "B"
-    elif percentage >= 40:
-        grade = "C"
-    else:
-        grade = "Fail"
+#     if percentage >= 80:
+#         grade = "A"
+#     elif percentage >= 60:
+#         grade = "B"
+#     elif percentage >= 40:
+#         grade = "C"
+#     else:
+#         grade = "Fail"
 
-    print("Student:", name)
-    print("Total Marks:", total)
-    print("Percentage:", percentage)
-    print("Grade:", grade)
+#     print("Student:", name)
+#     print("Total Marks:", total)
+#     print("Percentage:", percentage)
+#     print("Grade:", grade)
 
 
-student_result(
-    name="Rahul",
-    python=85,
-    java=75,
-    sql=90
+# student_result(
+#     name="Rahul",
+#     python=85,
+#     java=75,
+#     sql=90
+# )
+
+
+
+
+
+# Shopping Discount Calculator
+def shopping_bill(name, price, quantity, discount):
+
+    total = price * quantity
+
+    discount_amount = total * discount / 100
+
+    final_bill = total - discount_amount
+
+    print("Customer:", name)
+    print("Total Amount:", total)
+    print("Discount:", discount, "%")
+    print("Discount Amount:", discount_amount)
+    print("Final Bill:", final_bill)
+
+
+shopping_bill(
+    name="Nishant",
+    price=2000,
+    quantity=3,
+    discount=10
 )
