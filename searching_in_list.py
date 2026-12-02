@@ -81,17 +81,17 @@
 
 
 # Search for a student's name regardless of uppercase or lowercase letters.
-students = ["Rahul", "Nishant", "Amit", "Priya", "Nidhi"]
+# students = ["Rahul", "Nishant", "Amit", "Priya", "Nidhi"]
 
-target = "nishant"
+# target = "nishant"
 
-found = False
+# found = False
 
-for name in students:
-    if name.lower() == target.lower():
-        found = True
-        print("Student found:", name)
-        break
+# for name in students:
+#     if name.lower() == target.lower():
+#         found = True
+#         print("Student found:", name)
+#         break
 
-if not found:
-    print("Student not found")
+# if not found:
+#     print("Student not found")
