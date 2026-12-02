@@ -49,15 +49,31 @@
 
 
 # Create a Student class that stores a student's name and age and displays the details.
-class Student:
-    def __init__(self, name, age):
-        self.name = name
-        self.age = age
+# class Student:
+#     def __init__(self, name, age):
+#         self.name = name
+#         self.age = age
 
-    def __str__(self):
-        return f"Name: {self.name}, Age: {self.age}"
+#     def __str__(self):
+#         return f"Name: {self.name}, Age: {self.age}"
 
 
-s1 = Student("Nishant", 22)
+# s1 = Student("Nishant", 22)
 
-print(s1)
+# print(s1)
+
+
+
+
+# Create a ShoppingCart class that returns the total number of items in the cart
+class ShoppingCart:
+    def __init__(self, items):
+        self.items = items
+
+    def __len__(self):
+        return len(self.items)
+
+
+cart = ShoppingCart(["Laptop", "Mouse", "Keyboard"])
+
+print(len(cart))
