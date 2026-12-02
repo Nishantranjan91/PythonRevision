@@ -120,21 +120,52 @@
 
 
 # Create a custom class that behaves like a Python dictionary. You should be able to access and update values using square brackets.
-class MyDictionary:
-    def __init__(self):
-        self.data = {}
+# class MyDictionary:
+#     def __init__(self):
+#         self.data = {}
 
-    def __getitem__(self, key):
-        return self.data[key]
+#     def __getitem__(self, key):
+#         return self.data[key]
 
-    def __setitem__(self, key, value):
-        self.data[key] = value
+#     def __setitem__(self, key, value):
+#         self.data[key] = value
 
 
-d = MyDictionary()
+# d = MyDictionary()
 
-d["name"] = "Nishant"
-d["age"] = 22
+# d["name"] = "Nishant"
+# d["age"] = 22
 
-print(d["name"])
-print(d["age"])
+# print(d["name"])
+# print(d["age"])
+
+
+
+
+
+# Create a Calculator class that behaves like a function. You should be able to call its object directly and perform calculations.
+class Calculator:
+    def __init__(self, operation):
+        self.operation = operation
+
+    def __call__(self, a, b):
+        if self.operation == "add":
+            return a + b
+
+        elif self.operation == "multiply":
+            return a * b
+
+        elif self.operation == "subtract":
+            return a - b
+
+    def __str__(self):
+        return f"Calculator operation: {self.operation}"
+
+
+add = Calculator("add")
+multiply = Calculator("multiply")
+
+print(add(10, 20))
+print(multiply(10, 20))
+
+print(add)
