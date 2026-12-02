@@ -66,14 +66,31 @@
 
 
 # Create a ShoppingCart class that returns the total number of items in the cart
-class ShoppingCart:
-    def __init__(self, items):
-        self.items = items
+# class ShoppingCart:
+#     def __init__(self, items):
+#         self.items = items
 
-    def __len__(self):
-        return len(self.items)
+#     def __len__(self):
+#         return len(self.items)
 
 
-cart = ShoppingCart(["Laptop", "Mouse", "Keyboard"])
+# cart = ShoppingCart(["Laptop", "Mouse", "Keyboard"])
 
-print(len(cart))
+# print(len(cart))
+
+
+
+
+# Create a Book class. When two book objects are added using +, their prices should be added.
+class Book:
+    def __init__(self, price):
+        self.price = price
+
+    def __add__(self, other):
+        return self.price + other.price
+
+
+b1 = Book(500)
+b2 = Book(300)
+
+print(b1 + b2)
