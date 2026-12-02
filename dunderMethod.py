@@ -99,18 +99,42 @@
 
 
 # Create an Employee class. Compare two employees based on their salaries.
-class Employee:
-    def __init__(self, name, salary):
-        self.name = name
-        self.salary = salary
+# class Employee:
+#     def __init__(self, name, salary):
+#         self.name = name
+#         self.salary = salary
 
-    def __eq__(self, other):
-        return self.salary == other.salary
+#     def __eq__(self, other):
+#         return self.salary == other.salary
 
 
-e1 = Employee("Rahul", 30000)
-e2 = Employee("Nishant", 30000)
-e3 = Employee("Amit", 40000)
+# e1 = Employee("Rahul", 30000)
+# e2 = Employee("Nishant", 30000)
+# e3 = Employee("Amit", 40000)
 
-print(e1 == e2)
-print(e1 == e3)
+# print(e1 == e2)
+# print(e1 == e3)
+
+
+
+
+
+# Create a custom class that behaves like a Python dictionary. You should be able to access and update values using square brackets.
+class MyDictionary:
+    def __init__(self):
+        self.data = {}
+
+    def __getitem__(self, key):
+        return self.data[key]
+
+    def __setitem__(self, key, value):
+        self.data[key] = value
+
+
+d = MyDictionary()
+
+d["name"] = "Nishant"
+d["age"] = 22
+
+print(d["name"])
+print(d["age"])
