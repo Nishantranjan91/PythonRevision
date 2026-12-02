@@ -82,15 +82,35 @@
 
 
 # Create a Book class. When two book objects are added using +, their prices should be added.
-class Book:
-    def __init__(self, price):
-        self.price = price
+# class Book:
+#     def __init__(self, price):
+#         self.price = price
 
-    def __add__(self, other):
-        return self.price + other.price
+#     def __add__(self, other):
+#         return self.price + other.price
 
 
-b1 = Book(500)
-b2 = Book(300)
+# b1 = Book(500)
+# b2 = Book(300)
 
-print(b1 + b2)
+# print(b1 + b2)
+
+
+
+
+# Create an Employee class. Compare two employees based on their salaries.
+class Employee:
+    def __init__(self, name, salary):
+        self.name = name
+        self.salary = salary
+
+    def __eq__(self, other):
+        return self.salary == other.salary
+
+
+e1 = Employee("Rahul", 30000)
+e2 = Employee("Nishant", 30000)
+e3 = Employee("Amit", 40000)
+
+print(e1 == e2)
+print(e1 == e3)
