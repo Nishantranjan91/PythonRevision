@@ -92,18 +92,47 @@
 
 
 # Calculate Shopping Bill
-def shopping_bill(customer, product, price, quantity, discount):
-    total = price * quantity
-    discount_amount = total * discount / 100
-    final_amount = total - discount_amount
+# def shopping_bill(customer, product, price, quantity, discount):
+#     total = price * quantity
+#     discount_amount = total * discount / 100
+#     final_amount = total - discount_amount
 
-    print("Customer:", customer)
-    print("Product:", product)
-    print("Price:", price)
-    print("Quantity:", quantity)
-    print("Total Amount:", total)
-    print("Discount:", discount_amount)
-    print("Final Bill:", final_amount)
+#     print("Customer:", customer)
+#     print("Product:", product)
+#     print("Price:", price)
+#     print("Quantity:", quantity)
+#     print("Total Amount:", total)
+#     print("Discount:", discount_amount)
+#     print("Final Bill:", final_amount)
 
 
-shopping_bill("Nishant", "Laptop", 50000, 2, 10)
+# shopping_bill("Nishant", "Laptop", 50000, 2, 10)
+
+
+
+
+
+
+# Calculate Student Grade
+def student_result(name, maths, science, english, computer, practical):
+    total = maths + science + english + computer + practical
+    percentage = total / 5
+
+    if percentage >= 90:
+        grade = "A+"
+    elif percentage >= 80:
+        grade = "A"
+    elif percentage >= 70:
+        grade = "B"
+    elif percentage >= 60:
+        grade = "C"
+    else:
+        grade = "Fail"
+
+    print("Student:", name)
+    print("Total Marks:", total)
+    print("Percentage:", percentage)
+    print("Grade:", grade)
+
+
+student_result("Nishant", 90, 85, 80, 95, 90)
