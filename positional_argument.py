@@ -38,8 +38,19 @@
 
 
 # Addition of Two Numbers
-def add(a, b):
-    result = a + b
-    print("Addition:", result)
+# def add(a, b):
+#     result = a + b
+#     print("Addition:", result)
 
-add(10, 20)
+# add(10, 20)
+
+
+
+
+# Student Information
+def student(name, age, city):
+    print("Name:", name)
+    print("Age:", age)
+    print("City:", city)
+
+student("Nishant", 22, "Bihar")
