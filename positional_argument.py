@@ -28,8 +28,18 @@
 
 
 # Displaying student details
-def student(name, age):
-    print("Name:", name)
-    print("Age:", age)
+# def student(name, age):
+#     print("Name:", name)
+#     print("Age:", age)
 
-student("Rahul", 21)
+# student("Rahul", 21)
+
+
+
+
+# Addition of Two Numbers
+def add(a, b):
+    result = a + b
+    print("Addition:", result)
+
+add(10, 20)
