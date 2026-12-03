@@ -76,13 +76,34 @@
 
 
 # Calculate Employee Salary
-def salary(name, basic_salary, bonus, deduction):
-    final_salary = basic_salary + bonus - deduction
+# def salary(name, basic_salary, bonus, deduction):
+#     final_salary = basic_salary + bonus - deduction
 
-    print("Employee:", name)
-    print("Basic Salary:", basic_salary)
-    print("Bonus:", bonus)
-    print("Deduction:", deduction)
-    print("Final Salary:", final_salary)
+#     print("Employee:", name)
+#     print("Basic Salary:", basic_salary)
+#     print("Bonus:", bonus)
+#     print("Deduction:", deduction)
+#     print("Final Salary:", final_salary)
 
-salary("Amit", 30000, 5000, 2000)
+# salary("Amit", 30000, 5000, 2000)
+
+
+
+
+
+# Calculate Shopping Bill
+def shopping_bill(customer, product, price, quantity, discount):
+    total = price * quantity
+    discount_amount = total * discount / 100
+    final_amount = total - discount_amount
+
+    print("Customer:", customer)
+    print("Product:", product)
+    print("Price:", price)
+    print("Quantity:", quantity)
+    print("Total Amount:", total)
+    print("Discount:", discount_amount)
+    print("Final Bill:", final_amount)
+
+
+shopping_bill("Nishant", "Laptop", 50000, 2, 10)
