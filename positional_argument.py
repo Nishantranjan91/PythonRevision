@@ -48,9 +48,24 @@
 
 
 # Student Information
-def student(name, age, city):
-    print("Name:", name)
-    print("Age:", age)
-    print("City:", city)
+# def student(name, age, city):
+#     print("Name:", name)
+#     print("Age:", age)
+#     print("City:", city)
 
-student("Nishant", 22, "Bihar")
+# student("Nishant", 22, "Bihar")
+
+
+
+
+
+# Calculate Total Marks and Percentage
+def calculate_result(name, maths, science, english):
+    total = maths + science + english
+    percentage = total / 3
+
+    print("Student Name:", name)
+    print("Total Marks:", total)
+    print("Percentage:", percentage)
+
+calculate_result("Rahul", 80, 90, 85)
