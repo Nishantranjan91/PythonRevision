@@ -60,12 +60,29 @@
 
 
 # Calculate Total Marks and Percentage
-def calculate_result(name, maths, science, english):
-    total = maths + science + english
-    percentage = total / 3
+# def calculate_result(name, maths, science, english):
+#     total = maths + science + english
+#     percentage = total / 3
 
-    print("Student Name:", name)
-    print("Total Marks:", total)
-    print("Percentage:", percentage)
+#     print("Student Name:", name)
+#     print("Total Marks:", total)
+#     print("Percentage:", percentage)
 
-calculate_result("Rahul", 80, 90, 85)
+# calculate_result("Rahul", 80, 90, 85)
+
+
+
+
+
+
+# Calculate Employee Salary
+def salary(name, basic_salary, bonus, deduction):
+    final_salary = basic_salary + bonus - deduction
+
+    print("Employee:", name)
+    print("Basic Salary:", basic_salary)
+    print("Bonus:", bonus)
+    print("Deduction:", deduction)
+    print("Final Salary:", final_salary)
+
+salary("Amit", 30000, 5000, 2000)
