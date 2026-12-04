@@ -66,9 +66,40 @@
 
 
 # Calling a function with parameters
-def add(a, b):
-    result = a + b
-    print("Sum =", result)
+# def add(a, b):
+#     result = a + b
+#     print("Sum =", result)
+
+# # Calling the function
+# add(10, 20)
+
+
+
+
+
+
+# Student Marks Calculator
+
+def student_result(name, maths, science, english):
+
+    total = maths + science + english
+    average = total / 3
+
+    print("\nStudent Name:", name)
+    print("Total Marks:", total)
+    print("Average Marks:", average)
+
+    if average >= 40:
+        print("Result: Pass")
+    else:
+        print("Result: Fail")
+
 
 # Calling the function
-add(10, 20)
+student_result("Rahul", 85, 75, 90)
+student_result("Amit", 30, 35, 25)
+
+
+
+
+# 
