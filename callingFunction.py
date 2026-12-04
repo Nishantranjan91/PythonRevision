@@ -102,4 +102,52 @@ student_result("Amit", 30, 35, 25)
 
 
 
-# 
+# Banking System Using Multiple Function Calls
+
+balance = 10000
+
+
+def check_balance():
+    print("Current Balance: ₹", balance)
+
+
+def deposit(amount):
+    global balance
+
+    if amount > 0:
+        balance += amount
+        print("₹", amount, "Deposited Successfully!")
+    else:
+        print("Invalid Deposit Amount!")
+
+
+def withdraw(amount):
+    global balance
+
+    if amount <= 0:
+        print("Invalid Withdrawal Amount!")
+
+    elif amount > balance:
+        print("Insufficient Balance!")
+
+    else:
+        balance -= amount
+        print("₹", amount, "Withdrawn Successfully!")
+
+
+def banking_system():
+    print("Welcome to Python Banking System")
+
+    check_balance()
+
+    deposit(5000)
+
+    withdraw(3000)
+
+    withdraw(20000)
+
+    check_balance()
+
+
+# Main Function Call
+banking_system()
