@@ -85,19 +85,66 @@ colors = ("Red", "Green", "Blue")
 
 
 # Implement Stack using a Python List
-stack = []
+# stack = []
 
-# Push operation
-stack.append(10)
-stack.append(20)
-stack.append(30)
+# # Push operation
+# stack.append(10)
+# stack.append(20)
+# stack.append(30)
 
-print("Stack:", stack)
+# print("Stack:", stack)
 
-# Pop operation
-stack.pop()
+# # Pop operation
+# stack.pop()
 
-print("After Pop:", stack)
+# print("After Pop:", stack)
 
-# Display top element
-print("Top element:", stack[-1])
+# # Display top element
+# print("Top element:", stack[-1])
+
+
+
+
+# Implement a Singly Linked List
+class Node:
+    def __init__(self, data):
+        self.data = data
+        self.next = None
+
+
+class LinkedList:
+    def __init__(self):
+        self.head = None
+
+    def insert(self, data):
+        new_node = Node(data)
+
+        if self.head is None:
+            self.head = new_node
+            return
+
+        current = self.head
+
+        while current.next:
+            current = current.next
+
+        current.next = new_node
+
+    def display(self):
+        current = self.head
+
+        while current:
+            print(current.data, end=" -> ")
+            current = current.next
+
+        print("None")
+
+
+ll = LinkedList()
+
+ll.insert(10)
+ll.insert(20)
+ll.insert(30)
+ll.insert(40)
+
+ll.display()
