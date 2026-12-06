@@ -153,22 +153,74 @@ colors = ("Red", "Green", "Blue")
 
 
 # Implement Queue using Python
-from collections import deque
+# from collections import deque
 
-queue = deque()
+# queue = deque()
 
-# Enqueue operation
-queue.append(10)
-queue.append(20)
-queue.append(30)
-queue.append(40)
+# # Enqueue operation
+# queue.append(10)
+# queue.append(20)
+# queue.append(30)
+# queue.append(40)
 
-print("Queue:", list(queue))
+# print("Queue:", list(queue))
 
-# Dequeue operation
-queue.popleft()
+# # Dequeue operation
+# queue.popleft()
 
-print("After Dequeue:", list(queue))
+# print("After Dequeue:", list(queue))
 
-# Front element
-print("Front element:", queue[0])
+# # Front element
+# print("Front element:", queue[0])
+
+
+
+
+
+# Binary Search Tree
+class Node:
+    def __init__(self, data):
+        self.data = data
+        self.left = None
+        self.right = None
+
+
+class BST:
+    def insert(self, root, data):
+
+        if root is None:
+            return Node(data)
+
+        if data < root.data:
+            root.left = self.insert(root.left, data)
+
+        elif data > root.data:
+            root.right = self.insert(root.right, data)
+
+        return root
+
+    def search(self, root, key):
+
+        if root is None or root.data == key:
+            return root
+
+        if key < root.data:
+            return self.search(root.left, key)
+
+        return self.search(root.right, key)
+
+
+bst = BST()
+root = None
+
+values = [50, 30, 70, 20, 40, 60, 80]
+
+for value in values:
+    root = bst.insert(root, value)
+
+result = bst.search(root, 60)
+
+if result:
+    print("Element found:", result.data)
+else:
+    print("Element not found")
