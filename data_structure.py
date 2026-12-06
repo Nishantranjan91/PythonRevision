@@ -59,9 +59,23 @@ colors = ("Red", "Green", "Blue")
 
 # A String stores a sequence of characters. Strings are ordered and immutable, meaning their characters cannot be changed directly
 # Example of String
-name = "Nishant Ranjan"
+# name = "Nishant Ranjan"
 
-print(name)
-print(name[0])
-print(name.upper())
-print(len(name))
+# print(name)
+# print(name[0])
+# print(name.upper())
+# print(len(name))
+
+
+
+
+# Find the largest element in a list
+numbers = [10, 25, 7, 45, 18, 32]
+
+largest = numbers[0]
+
+for num in numbers:
+    if num > largest:
+        largest = num
+
+print("Largest element:", largest)
