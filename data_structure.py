@@ -70,12 +70,34 @@ colors = ("Red", "Green", "Blue")
 
 
 # Find the largest element in a list
-numbers = [10, 25, 7, 45, 18, 32]
+# numbers = [10, 25, 7, 45, 18, 32]
 
-largest = numbers[0]
+# largest = numbers[0]
 
-for num in numbers:
-    if num > largest:
-        largest = num
+# for num in numbers:
+#     if num > largest:
+#         largest = num
 
-print("Largest element:", largest)
+# print("Largest element:", largest)
+
+
+
+
+
+# Implement Stack using a Python List
+stack = []
+
+# Push operation
+stack.append(10)
+stack.append(20)
+stack.append(30)
+
+print("Stack:", stack)
+
+# Pop operation
+stack.pop()
+
+print("After Pop:", stack)
+
+# Display top element
+print("Top element:", stack[-1])
