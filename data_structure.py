@@ -178,49 +178,89 @@ colors = ("Red", "Green", "Blue")
 
 
 # Binary Search Tree
-class Node:
-    def __init__(self, data):
-        self.data = data
-        self.left = None
-        self.right = None
+# class Node:
+#     def __init__(self, data):
+#         self.data = data
+#         self.left = None
+#         self.right = None
 
 
-class BST:
-    def insert(self, root, data):
+# class BST:
+#     def insert(self, root, data):
 
-        if root is None:
-            return Node(data)
+#         if root is None:
+#             return Node(data)
 
-        if data < root.data:
-            root.left = self.insert(root.left, data)
+#         if data < root.data:
+#             root.left = self.insert(root.left, data)
 
-        elif data > root.data:
-            root.right = self.insert(root.right, data)
+#         elif data > root.data:
+#             root.right = self.insert(root.right, data)
 
-        return root
+#         return root
 
-    def search(self, root, key):
+#     def search(self, root, key):
 
-        if root is None or root.data == key:
-            return root
+#         if root is None or root.data == key:
+#             return root
 
-        if key < root.data:
-            return self.search(root.left, key)
+#         if key < root.data:
+#             return self.search(root.left, key)
 
-        return self.search(root.right, key)
+#         return self.search(root.right, key)
 
 
-bst = BST()
-root = None
+# bst = BST()
+# root = None
 
-values = [50, 30, 70, 20, 40, 60, 80]
+# values = [50, 30, 70, 20, 40, 60, 80]
 
-for value in values:
-    root = bst.insert(root, value)
+# for value in values:
+#     root = bst.insert(root, value)
 
-result = bst.search(root, 60)
+# result = bst.search(root, 60)
 
-if result:
-    print("Element found:", result.data)
-else:
-    print("Element not found")
+# if result:
+#     print("Element found:", result.data)
+# else:
+#     print("Element not found")
+
+
+
+
+
+# Graph Traversal using BFS
+
+from collections import deque
+
+graph = {
+    'A': ['B', 'C'],
+    'B': ['D', 'E'],
+    'C': ['F'],
+    'D': [],
+    'E': ['F'],
+    'F': []
+}
+
+
+def bfs(graph, start):
+
+    visited = set()
+    queue = deque([start])
+
+    visited.add(start)
+
+    while queue:
+
+        node = queue.popleft()
+
+        print(node, end=" ")
+
+        for neighbor in graph[node]:
+
+            if neighbor not in visited:
+                visited.add(neighbor)
+                queue.append(neighbor)
+
+
+bfs(graph, 'A')
