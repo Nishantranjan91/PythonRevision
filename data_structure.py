@@ -106,45 +106,69 @@ colors = ("Red", "Green", "Blue")
 
 
 # Implement a Singly Linked List
-class Node:
-    def __init__(self, data):
-        self.data = data
-        self.next = None
+# class Node:
+#     def __init__(self, data):
+#         self.data = data
+#         self.next = None
 
 
-class LinkedList:
-    def __init__(self):
-        self.head = None
+# class LinkedList:
+#     def __init__(self):
+#         self.head = None
 
-    def insert(self, data):
-        new_node = Node(data)
+#     def insert(self, data):
+#         new_node = Node(data)
 
-        if self.head is None:
-            self.head = new_node
-            return
+#         if self.head is None:
+#             self.head = new_node
+#             return
 
-        current = self.head
+#         current = self.head
 
-        while current.next:
-            current = current.next
+#         while current.next:
+#             current = current.next
 
-        current.next = new_node
+#         current.next = new_node
 
-    def display(self):
-        current = self.head
+#     def display(self):
+#         current = self.head
 
-        while current:
-            print(current.data, end=" -> ")
-            current = current.next
+#         while current:
+#             print(current.data, end=" -> ")
+#             current = current.next
 
-        print("None")
+#         print("None")
 
 
-ll = LinkedList()
+# ll = LinkedList()
 
-ll.insert(10)
-ll.insert(20)
-ll.insert(30)
-ll.insert(40)
+# ll.insert(10)
+# ll.insert(20)
+# ll.insert(30)
+# ll.insert(40)
 
-ll.display()
+# ll.display()
+
+
+
+
+# Implement Queue using Python
+from collections import deque
+
+queue = deque()
+
+# Enqueue operation
+queue.append(10)
+queue.append(20)
+queue.append(30)
+queue.append(40)
+
+print("Queue:", list(queue))
+
+# Dequeue operation
+queue.popleft()
+
+print("After Dequeue:", list(queue))
+
+# Front element
+print("Front element:", queue[0])
