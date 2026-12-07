@@ -63,22 +63,42 @@
 
 
 # Abstraction means hiding implementation details and exposing only the essential functionality.
-from abc import ABC, abstractmethod
+# from abc import ABC, abstractmethod
 
-class Shape(ABC):
-    @abstractmethod
-    def area(self):
-        pass
+# class Shape(ABC):
+#     @abstractmethod
+#     def area(self):
+#         pass
 
-class Rectangle(Shape):
-    def __init__(self, length, width):
-        self.length = length
-        self.width = width
+# class Rectangle(Shape):
+#     def __init__(self, length, width):
+#         self.length = length
+#         self.width = width
 
-    def area(self):
-        return self.length * self.width
+#     def area(self):
+#         return self.length * self.width
 
-r = Rectangle(5, 3)
-print("Area:", r.area())
+# r = Rectangle(5, 3)
+# print("Area:", r.area())
 
+
+
+# Class and Object
+# Creating a class
+class Car:
+    def __init__(self, brand, color):
+        self.brand = brand
+        self.color = color
+
+    def display(self):
+        print("Brand:", self.brand)
+        print("Color:", self.color)
+
+
+# Creating objects
+car1 = Car("BMW", "Black")
+car2 = Car("Audi", "White")
+
+car1.display()
+car2.display()
 
