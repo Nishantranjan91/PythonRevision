@@ -152,19 +152,52 @@
 
 
 # Encapsulation
-class BankAccount:
-    def __init__(self, balance):
-        self.__balance = balance
+# class BankAccount:
+#     def __init__(self, balance):
+#         self.__balance = balance
 
-    def deposit(self, amount):
-        self.__balance += amount
+#     def deposit(self, amount):
+#         self.__balance += amount
 
-    def show_balance(self):
-        print("Balance:", self.__balance)
+#     def show_balance(self):
+#         print("Balance:", self.__balance)
 
 
-# Creating object
-account = BankAccount(5000)
+# # Creating object
+# account = BankAccount(5000)
 
-account.deposit(2000)
-account.show_balance()
+# account.deposit(2000)
+# account.show_balance()
+
+
+
+
+# Abstraction
+from abc import ABC, abstractmethod
+
+
+class Vehicle(ABC):
+
+    @abstractmethod
+    def start(self):
+        pass
+
+
+class Car(Vehicle):
+
+    def start(self):
+        print("Car starts with a key")
+
+
+class Bike(Vehicle):
+
+    def start(self):
+        print("Bike starts with a button")
+
+
+# Creating objects
+car = Car()
+bike = Bike()
+
+car.start()
+bike.start()
