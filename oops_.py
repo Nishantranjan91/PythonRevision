@@ -106,19 +106,44 @@
 
 
 # Inheritance
-class Animal:
-    def eat(self):
-        print("Animal is eating")
+# class Animal:
+#     def eat(self):
+#         print("Animal is eating")
 
 
-class Dog(Animal):
-    def bark(self):
-        print("Dog is barking")
+# class Dog(Animal):
+#     def bark(self):
+#         print("Dog is barking")
 
 
-# Creating object
-d = Dog()
+# # Creating object
+# d = Dog()
 
-d.eat()
-d.bark()
+# d.eat()
+# d.bark()
 
+
+
+
+
+# Polymorphism
+class Dog:
+    def sound(self):
+        print("Dog barks")
+
+
+class Cat:
+    def sound(self):
+        print("Cat meows")
+
+
+class Cow:
+    def sound(self):
+        print("Cow moos")
+
+
+# Creating objects
+animals = [Dog(), Cat(), Cow()]
+
+for animal in animals:
+    animal.sound()
