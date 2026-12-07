@@ -85,20 +85,40 @@
 
 # Class and Object
 # Creating a class
-class Car:
-    def __init__(self, brand, color):
-        self.brand = brand
-        self.color = color
+# class Car:
+#     def __init__(self, brand, color):
+#         self.brand = brand
+#         self.color = color
 
-    def display(self):
-        print("Brand:", self.brand)
-        print("Color:", self.color)
+#     def display(self):
+#         print("Brand:", self.brand)
+#         print("Color:", self.color)
 
 
-# Creating objects
-car1 = Car("BMW", "Black")
-car2 = Car("Audi", "White")
+# # Creating objects
+# car1 = Car("BMW", "Black")
+# car2 = Car("Audi", "White")
 
-car1.display()
-car2.display()
+# car1.display()
+# car2.display()
+
+
+
+
+# Inheritance
+class Animal:
+    def eat(self):
+        print("Animal is eating")
+
+
+class Dog(Animal):
+    def bark(self):
+        print("Dog is barking")
+
+
+# Creating object
+d = Dog()
+
+d.eat()
+d.bark()
 
