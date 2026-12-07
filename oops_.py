@@ -127,23 +127,44 @@
 
 
 # Polymorphism
-class Dog:
-    def sound(self):
-        print("Dog barks")
+# class Dog:
+#     def sound(self):
+#         print("Dog barks")
 
 
-class Cat:
-    def sound(self):
-        print("Cat meows")
+# class Cat:
+#     def sound(self):
+#         print("Cat meows")
 
 
-class Cow:
-    def sound(self):
-        print("Cow moos")
+# class Cow:
+#     def sound(self):
+#         print("Cow moos")
 
 
-# Creating objects
-animals = [Dog(), Cat(), Cow()]
+# # Creating objects
+# animals = [Dog(), Cat(), Cow()]
 
-for animal in animals:
-    animal.sound()
+# for animal in animals:
+#     animal.sound()
+
+
+
+
+# Encapsulation
+class BankAccount:
+    def __init__(self, balance):
+        self.__balance = balance
+
+    def deposit(self, amount):
+        self.__balance += amount
+
+    def show_balance(self):
+        print("Balance:", self.__balance)
+
+
+# Creating object
+account = BankAccount(5000)
+
+account.deposit(2000)
+account.show_balance()
