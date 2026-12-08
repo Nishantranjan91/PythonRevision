@@ -81,11 +81,27 @@
 
 
 # Convert Celsius into Fahrenheit
-celsius = [0, 10, 20, 30, 40]
+# celsius = [0, 10, 20, 30, 40]
 
-fahrenheit = list(map(
-    lambda c: (c * 9/5) + 32,
-    celsius
-))
+# fahrenheit = list(map(
+#     lambda c: (c * 9/5) + 32,
+#     celsius
+# ))
 
-print(fahrenheit)
+# print(fahrenheit)
+
+
+
+
+
+# Extract names from a list of dictionaries
+students = [
+    {"name": "Rahul", "marks": 85},
+    {"name": "Aman", "marks": 90},
+    {"name": "Priya", "marks": 95},
+    {"name": "Neha", "marks": 80}
+]
+
+result = list(map(lambda x: x["name"], students))
+
+print(result)
