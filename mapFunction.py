@@ -50,8 +50,19 @@
 
 
 # Convert Strings into Uppercase
-names = ["rahul", "nishant", "rohit", "amit"]
+# names = ["rahul", "nishant", "rohit", "amit"]
 
-result = map(str.upper, names)
+# result = map(str.upper, names)
 
-print(list(result))
+# print(list(result))
+
+
+
+
+
+# Convert strings into integers
+numbers = ["10", "20", "30", "40", "50"]
+
+result = list(map(int, numbers))
+
+print(result)
