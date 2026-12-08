@@ -71,8 +71,21 @@
 
 
 # Calculate the square of each number
-numbers = [2, 3, 4, 5, 6]
+# numbers = [2, 3, 4, 5, 6]
 
-result = list(map(lambda x: x**2, numbers))
+# result = list(map(lambda x: x**2, numbers))
 
-print(result)
+# print(result)
+
+
+
+
+# Convert Celsius into Fahrenheit
+celsius = [0, 10, 20, 30, 40]
+
+fahrenheit = list(map(
+    lambda c: (c * 9/5) + 32,
+    celsius
+))
+
+print(fahrenheit)
