@@ -95,13 +95,33 @@
 
 
 # Extract names from a list of dictionaries
+# students = [
+#     {"name": "Rahul", "marks": 85},
+#     {"name": "Aman", "marks": 90},
+#     {"name": "Priya", "marks": 95},
+#     {"name": "Neha", "marks": 80}
+# ]
+
+# result = list(map(lambda x: x["name"], students))
+
+# print(result)
+
+
+
+
+# Calculate the total marks of each student
 students = [
-    {"name": "Rahul", "marks": 85},
-    {"name": "Aman", "marks": 90},
-    {"name": "Priya", "marks": 95},
-    {"name": "Neha", "marks": 80}
+    {"name": "Rahul", "marks": [80, 85, 90]},
+    {"name": "Aman", "marks": [70, 75, 80]},
+    {"name": "Priya", "marks": [90, 95, 85]}
 ]
 
-result = list(map(lambda x: x["name"], students))
+result = list(map(
+    lambda student: {
+        "name": student["name"],
+        "total": sum(student["marks"])
+    },
+    students
+))
 
 print(result)
