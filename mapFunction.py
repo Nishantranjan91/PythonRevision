@@ -104,24 +104,39 @@
 
 # result = list(map(lambda x: x["name"], students))
 
-# print(result)
+# print(result) 
 
 
 
 
 # Calculate the total marks of each student
-students = [
-    {"name": "Rahul", "marks": [80, 85, 90]},
-    {"name": "Aman", "marks": [70, 75, 80]},
-    {"name": "Priya", "marks": [90, 95, 85]}
-]
+# students = [
+#     {"name": "Rahul", "marks": [80, 85, 90]},
+#     {"name": "Aman", "marks": [70, 75, 80]},
+#     {"name": "Priya", "marks": [90, 95, 85]}
+# ]
+
+# result = list(map(
+#     lambda student: {
+#         "name": student["name"],
+#         "total": sum(student["marks"])
+#     },
+#     students
+# ))
+
+# print(result)
+
+
+
+# Use map() with multiple lists
+list1 = [10, 20, 30, 40, 50]
+
+list2 = [1, 2, 3, 4, 5]
 
 result = list(map(
-    lambda student: {
-        "name": student["name"],
-        "total": sum(student["marks"])
-    },
-    students
+    lambda x, y: x + y,
+    list1,
+    list2
 ))
 
 print(result)
