@@ -68,23 +68,51 @@
 
 
 # Multilevel Inheritance
-class Grandfather:
-    def land(self):
-        print("Grandfather has land")
+# class Grandfather:
+#     def land(self):
+#         print("Grandfather has land")
 
 
-class Father(Grandfather):
-    def house(self):
-        print("Father has a house")
+# class Father(Grandfather):
+#     def house(self):
+#         print("Father has a house")
 
 
-class Son(Father):
-    def car(self):
-        print("Son has a car")
+# class Son(Father):
+#     def car(self):
+#         print("Son has a car")
 
 
-obj = Son()
+# obj = Son()
 
-obj.land()
-obj.house()
-obj.car()
+# obj.land()
+# obj.house()
+# obj.car()
+
+
+
+
+# Hierarchical Inheritance
+class Animal:
+    def eat(self):
+        print("Animals can eat")
+
+
+class Dog(Animal):
+    def bark(self):
+        print("Dog is barking")
+
+
+class Cat(Animal):
+    def meow(self):
+        print("Cat is meowing")
+
+
+dog = Dog()
+cat = Cat()
+
+dog.eat()
+dog.bark()
+
+cat.eat()
+cat.meow()
