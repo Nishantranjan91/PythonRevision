@@ -122,26 +122,51 @@
 
 
 # Intermediate – Inheritance with Constructor
-class Person:
-    def __init__(self, name, age):
-        self.name = name
-        self.age = age
+# class Person:
+#     def __init__(self, name, age):
+#         self.name = name
+#         self.age = age
 
-    def display(self):
-        print("Name:", self.name)
-        print("Age:", self.age)
-
-
-class Student(Person):
-    def __init__(self, name, age, course):
-        super().__init__(name, age)
-        self.course = course
-
-    def show_course(self):
-        print("Course:", self.course)
+#     def display(self):
+#         print("Name:", self.name)
+#         print("Age:", self.age)
 
 
-s1 = Student("Rahul", 22, "Python")
+# class Student(Person):
+#     def __init__(self, name, age, course):
+#         super().__init__(name, age)
+#         self.course = course
 
-s1.display()
-s1.show_course()
+#     def show_course(self):
+#         print("Course:", self.course)
+
+
+# s1 = Student("Rahul", 22, "Python")
+
+# s1.display()
+# s1.show_course()
+
+
+
+
+# Multiple Inheritance
+class Father:
+    def father_skill(self):
+        print("Father knows driving")
+
+
+class Mother:
+    def mother_skill(self):
+        print("Mother knows cooking")
+
+
+class Child(Father, Mother):
+    def child_skill(self):
+        print("Child knows coding")
+
+
+obj = Child()
+
+obj.father_skill()
+obj.mother_skill()
+obj.child_skill()
