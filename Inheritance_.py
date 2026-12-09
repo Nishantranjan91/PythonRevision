@@ -93,26 +93,55 @@
 
 
 # Hierarchical Inheritance
-class Animal:
-    def eat(self):
-        print("Animals can eat")
+# class Animal:
+#     def eat(self):
+#         print("Animals can eat")
 
 
-class Dog(Animal):
-    def bark(self):
-        print("Dog is barking")
+# class Dog(Animal):
+#     def bark(self):
+#         print("Dog is barking")
 
 
-class Cat(Animal):
-    def meow(self):
-        print("Cat is meowing")
+# class Cat(Animal):
+#     def meow(self):
+#         print("Cat is meowing")
 
 
-dog = Dog()
-cat = Cat()
+# dog = Dog()
+# cat = Cat()
 
-dog.eat()
-dog.bark()
+# dog.eat()
+# dog.bark()
 
-cat.eat()
-cat.meow()
+# cat.eat()
+# cat.meow()
+
+
+
+
+
+# Intermediate – Inheritance with Constructor
+class Person:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+    def display(self):
+        print("Name:", self.name)
+        print("Age:", self.age)
+
+
+class Student(Person):
+    def __init__(self, name, age, course):
+        super().__init__(name, age)
+        self.course = course
+
+    def show_course(self):
+        print("Course:", self.course)
+
+
+s1 = Student("Rahul", 22, "Python")
+
+s1.display()
+s1.show_course()
