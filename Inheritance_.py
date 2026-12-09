@@ -51,17 +51,40 @@
 
 
 # Single Inheritance
-class Father:
+# class Father:
+#     def house(self):
+#         print("Father has a house")
+
+
+# class Son(Father):
+#     def bike(self):
+#         print("Son has a bike")
+
+
+# obj = Son()
+
+# obj.house()
+# obj.bike()
+
+
+# Multilevel Inheritance
+class Grandfather:
+    def land(self):
+        print("Grandfather has land")
+
+
+class Father(Grandfather):
     def house(self):
         print("Father has a house")
 
 
 class Son(Father):
-    def bike(self):
-        print("Son has a bike")
+    def car(self):
+        print("Son has a car")
 
 
 obj = Son()
 
+obj.land()
 obj.house()
-obj.bike()
+obj.car()
