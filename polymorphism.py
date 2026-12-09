@@ -37,23 +37,46 @@
 
 
 # Method Overriding
-class Animal:
-    def sound(self):
-        print("Animal makes a sound")
+# class Animal:
+#     def sound(self):
+#         print("Animal makes a sound")
 
 
-class Dog(Animal):
-    def sound(self):
-        print("Dog barks")
+# class Dog(Animal):
+#     def sound(self):
+#         print("Dog barks")
 
 
-class Cat(Animal):
-    def sound(self):
-        print("Cat meows")
+# class Cat(Animal):
+#     def sound(self):
+#         print("Cat meows")
 
 
-dog = Dog()
-cat = Cat()
+# dog = Dog()
+# cat = Cat()
 
-dog.sound()
-cat.sound()
+# dog.sound()
+# cat.sound()
+
+
+
+
+
+# Polymorphism with Different Classes
+class Car:
+    def start(self):
+        print("Car starts with a key")
+
+
+class Bike:
+    def start(self):
+        print("Bike starts with a button")
+
+
+class Bus:
+    def start(self):
+        print("Bus starts with a switch")
+
+
+for vehicle in [Car(), Bike(), Bus()]:
+    vehicle.start()
