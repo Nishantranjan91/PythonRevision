@@ -39,13 +39,34 @@
 
 
 # Deep Copy of a Nested List
+# import copy
+
+# original = [10, 20, [30, 40]]
+
+# copied = copy.deepcopy(original)
+
+# copied[2][0] = 100
+
+# print("Original List:", original)
+# print("Copied List:", copied)
+
+
+
+
+# Deep Copy of a Dictionary
 import copy
 
-original = [10, 20, [30, 40]]
+student = {
+    "name": "Rahul",
+    "marks": {
+        "Python": 85,
+        "Java": 90
+    }
+}
 
-copied = copy.deepcopy(original)
+new_student = copy.deepcopy(student)
 
-copied[2][0] = 100
+new_student["marks"]["Python"] = 100
 
-print("Original List:", original)
-print("Copied List:", copied)
+print("Original:", student)
+print("Copied:", new_student)
