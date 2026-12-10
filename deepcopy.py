@@ -76,20 +76,52 @@
 
 
 # Deep Copy of a List Containing Dictionaries
+# import copy
+
+# employees = [
+#     {"name": "Amit", "salary": 30000},
+#     {"name": "Neha", "salary": 40000},
+#     {"name": "Ravi", "salary": 50000}
+# ]
+
+# new_employees = copy.deepcopy(employees)
+
+# new_employees[0]["salary"] = 60000
+
+# print("Original Employees:")
+# print(employees)
+
+# print("\nUpdated Employees:")
+# print(new_employees)
+
+
+
+
+
+# Deep Copy of Custom Objects
 import copy
 
-employees = [
-    {"name": "Amit", "salary": 30000},
-    {"name": "Neha", "salary": 40000},
-    {"name": "Ravi", "salary": 50000}
-]
+class Address:
+    def __init__(self, city):
+        self.city = city
 
-new_employees = copy.deepcopy(employees)
 
-new_employees[0]["salary"] = 60000
+class Student:
+    def __init__(self, name, address):
+        self.name = name
+        self.address = address
 
-print("Original Employees:")
-print(employees)
 
-print("\nUpdated Employees:")
-print(new_employees)
+address1 = Address("Patna")
+
+student1 = Student("Nishant", address1)
+
+student2 = copy.deepcopy(student1)
+
+student2.address.city = "Bengaluru"
+
+print("Original Student:")
+print(student1.name, student1.address.city)
+
+print("Copied Student:")
+print(student2.name, student2.address.city)
