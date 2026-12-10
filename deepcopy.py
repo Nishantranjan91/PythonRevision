@@ -54,19 +54,42 @@
 
 
 # Deep Copy of a Dictionary
+# import copy
+
+# student = {
+#     "name": "Rahul",
+#     "marks": {
+#         "Python": 85,
+#         "Java": 90
+#     }
+# }
+
+# new_student = copy.deepcopy(student)
+
+# new_student["marks"]["Python"] = 100
+
+# print("Original:", student)
+# print("Copied:", new_student)
+
+
+
+
+
+# Deep Copy of a List Containing Dictionaries
 import copy
 
-student = {
-    "name": "Rahul",
-    "marks": {
-        "Python": 85,
-        "Java": 90
-    }
-}
+employees = [
+    {"name": "Amit", "salary": 30000},
+    {"name": "Neha", "salary": 40000},
+    {"name": "Ravi", "salary": 50000}
+]
 
-new_student = copy.deepcopy(student)
+new_employees = copy.deepcopy(employees)
 
-new_student["marks"]["Python"] = 100
+new_employees[0]["salary"] = 60000
 
-print("Original:", student)
-print("Copied:", new_student)
+print("Original Employees:")
+print(employees)
+
+print("\nUpdated Employees:")
+print(new_employees)
