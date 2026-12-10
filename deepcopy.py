@@ -99,29 +99,59 @@
 
 
 # Deep Copy of Custom Objects
+# import copy
+
+# class Address:
+#     def __init__(self, city):
+#         self.city = city
+
+
+# class Student:
+#     def __init__(self, name, address):
+#         self.name = name
+#         self.address = address
+
+
+# address1 = Address("Patna")
+
+# student1 = Student("Nishant", address1)
+
+# student2 = copy.deepcopy(student1)
+
+# student2.address.city = "Bengaluru"
+
+# print("Original Student:")
+# print(student1.name, student1.address.city)
+
+# print("Copied Student:")
+# print(student2.name, student2.address.city)
+
+
+
+
+
+# Deep Copy with Shared Nested Objects
 import copy
 
-class Address:
-    def __init__(self, city):
-        self.city = city
+shared_list = [10, 20, 30]
 
+original = {
+    "first": shared_list,
+    "second": shared_list
+}
 
-class Student:
-    def __init__(self, name, address):
-        self.name = name
-        self.address = address
+copied = copy.deepcopy(original)
 
+print("Original references:")
+print(original["first"] is original["second"])
 
-address1 = Address("Patna")
+print("\nCopied references:")
+print(copied["first"] is copied["second"])
 
-student1 = Student("Nishant", address1)
+print("\nOriginal and copied:")
+print(original["first"] is copied["first"])
 
-student2 = copy.deepcopy(student1)
+copied["first"][0] = 999
 
-student2.address.city = "Bengaluru"
-
-print("Original Student:")
-print(student1.name, student1.address.city)
-
-print("Copied Student:")
-print(student2.name, student2.address.city)
+print("\nOriginal:", original)
+print("Copied:", copied)
