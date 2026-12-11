@@ -36,6 +36,25 @@
 
 
 # set constructor:
-a = [1,3,3,44,49,34,567,99]
-s = set(a)
-print(s)
+# a = [1,3,3,44,49,34,567,99]
+# s = set(a)
+# print(s)
+
+
+
+
+# Find common elements between two lists using Set
+students_class_A = ["Rahul", "Amit", "Nishant", "Priya", "Rohit"]
+
+students_class_B = ["Amit", "Priya", "Karan", "Nishant", "Sneha"]
+
+# Convert lists into sets
+set_A = set(students_class_A)
+set_B = set(students_class_B)
+
+# Find common students
+common_students = set_A.intersection(set_B)
+
+print("Class A:", set_A)
+print("Class B:", set_B)
+print("Common Students:", common_students)
