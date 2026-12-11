@@ -41,9 +41,26 @@
 
 # Using pop() with an index
 
-numbers = [10, 20, 30, 40, 50]
+# numbers = [10, 20, 30, 40, 50]
 
-removed_item = numbers.pop(2)
+# removed_item = numbers.pop(2)
 
-print("Removed Item:", removed_item)
-print("Updated List:", numbers)
+# print("Removed Item:", removed_item)
+# print("Updated List:", numbers)
+
+
+
+
+# Remove the second-highest element
+numbers = [10, 50, 30, 80, 20, 60]
+
+# Sort the list in descending order
+numbers.sort(reverse=True)
+
+print("Sorted list:", numbers)
+
+# Remove the second-highest number
+removed = numbers.pop(1)
+
+print("Removed element:", removed)
+print("Updated list:", numbers)
