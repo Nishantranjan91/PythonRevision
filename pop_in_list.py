@@ -52,15 +52,40 @@
 
 
 # Remove the second-highest element
-numbers = [10, 50, 30, 80, 20, 60]
+# numbers = [10, 50, 30, 80, 20, 60]
 
-# Sort the list in descending order
-numbers.sort(reverse=True)
+# # Sort the list in descending order
+# numbers.sort(reverse=True)
 
-print("Sorted list:", numbers)
+# print("Sorted list:", numbers)
 
-# Remove the second-highest number
-removed = numbers.pop(1)
+# # Remove the second-highest number
+# removed = numbers.pop(1)
 
-print("Removed element:", removed)
-print("Updated list:", numbers)
+# print("Removed element:", removed)
+# print("Updated list:", numbers)
+
+
+
+
+# Remove duplicate elements using pop()
+numbers = [10, 20, 30, 20, 40, 10, 50, 30]
+
+i = 0
+
+while i < len(numbers):
+
+    j = i + 1
+
+    while j < len(numbers):
+
+        if numbers[i] == numbers[j]:
+
+            removed = numbers.pop(j)
+
+            print("Removed duplicate:", removed)
+
+        else:
+            j += 1
+
+print("Final list:", numbers)
