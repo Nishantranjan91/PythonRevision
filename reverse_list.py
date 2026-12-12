@@ -42,8 +42,22 @@
 
 
 # Reverse a List Without Using reverse()
-numbers = [1, 2, 3, 4, 5]
+# numbers = [1, 2, 3, 4, 5]
 
-reversed_list = numbers[::-1]
+# reversed_list = numbers[::-1]
+
+# print(reversed_list)
+
+
+
+
+
+# Reverse a List Using a For Loop
+numbers = [10, 20, 30, 40, 50]
+
+reversed_list = []
+
+for i in range(len(numbers) - 1, -1, -1):
+    reversed_list.append(numbers[i])
 
 print(reversed_list)
