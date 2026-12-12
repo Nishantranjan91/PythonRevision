@@ -53,57 +53,57 @@
 
 # Password Hashing and Verification System
 
-import hashlib
-import secrets
-import hmac
+# import hashlib
+# import secrets    
+# import hmac
 
 
-def generate_password_hash(password):
+# def generate_password_hash(password):
 
-    # Generate a random salt
-    salt = secrets.token_bytes(16)
+#     # Generate a random salt
+#     salt = secrets.token_bytes(16)
 
-    # Generate password hash
-    password_hash = hashlib.pbkdf2_hmac(
-        'sha256',
-        password.encode(),
-        salt,
-        200000
-    )
+#     # Generate password hash
+#     password_hash = hashlib.pbkdf2_hmac(
+#         'sha256',
+#         password.encode(),
+#         salt,
+#         200000
+#     )
 
-    return salt, password_hash
-
-
-def verify_password(password, salt, stored_hash):
-
-    # Generate hash of entered password
-    new_hash = hashlib.pbkdf2_hmac(
-        'sha256',
-        password.encode(),
-        salt,
-        200000
-    )
-
-    # Compare both hash values securely
-    return hmac.compare_digest(new_hash, stored_hash)
+#     return salt, password_hash
 
 
-# User registration
-username = "Rahul"
-password = "Python@123"
+# def verify_password(password, salt, stored_hash):
 
-salt, stored_hash = generate_password_hash(password)
+#     # Generate hash of entered password
+#     new_hash = hashlib.pbkdf2_hmac(
+#         'sha256',
+#         password.encode(),
+#         salt,
+#         200000
+#     )
 
-print("Registration Successful!")
-print("Username:", username)
-print("Stored Salt:", salt.hex())
-print("Stored Hash:", stored_hash.hex())
+#     # Compare both hash values securely
+#     return hmac.compare_digest(new_hash, stored_hash)
 
 
-# User login
-entered_password = input("\nEnter Your Password: ")
+# # User registration
+# username = "Rahul"
+# password = "Python@123"
 
-if verify_password(entered_password, salt, stored_hash):
-    print("Login Successful!")
-else:
-    print("Incorrect Password!")
+# salt, stored_hash = generate_password_hash(password)
+
+# print("Registration Successful!")
+# print("Username:", username)
+# print("Stored Salt:", salt.hex())
+# print("Stored Hash:", stored_hash.hex())
+
+
+# # User login
+# entered_password = input("\nEnter Your Password: ")
+
+# if verify_password(entered_password, salt, stored_hash):
+#     print("Login Successful!")
+# else:
+#     print("Incorrect Password!")

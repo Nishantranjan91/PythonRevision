@@ -62,49 +62,55 @@
 
 # Optimized Bubble Sort
 
-def bubble_sort(arr, order="ascending"):
+# def bubble_sort(arr, order="ascending"):
 
-    n = len(arr)
-    comparisons = 0
-    swaps = 0
-    passes = 0
+#     n = len(arr)
+#     comparisons = 0
+#     swaps = 0
+#     passes = 0
 
-    for i in range(n - 1):
+#     for i in range(n - 1):
 
-        swapped = False
-        passes += 1
+#         swapped = False
+#         passes += 1
 
-        for j in range(n - i - 1):
+#         for j in range(n - i - 1):
 
-            comparisons += 1
+#             comparisons += 1
 
-            if order == "ascending":
-                condition = arr[j] > arr[j + 1]
-            else:
-                condition = arr[j] < arr[j + 1]
+#             if order == "ascending":
+#                 condition = arr[j] > arr[j + 1]
+#             else:
+#                 condition = arr[j] < arr[j + 1]
 
-            if condition:
-                arr[j], arr[j + 1] = arr[j + 1], arr[j]
-                swaps += 1
-                swapped = True
+#             if condition:
+#                 arr[j], arr[j + 1] = arr[j + 1], arr[j]
+#                 swaps += 1
+#                 swapped = True
 
-        if not swapped:
-            break
+#         if not swapped:
+#             break
 
-    print("\nSorted List:", arr)
-    print("Total Comparisons:", comparisons)
-    print("Total Swaps:", swaps)
-    print("Total Passes:", passes)
+#     print("\nSorted List:", arr)
+#     print("Total Comparisons:", comparisons)
+#     print("Total Swaps:", swaps)
+#     print("Total Passes:", passes)
 
-    return arr
+#     return arr
 
 
-numbers = [45, 12, 89, 33, 7, 56, 21]
+# numbers = [45, 12, 89, 33, 7, 56, 21]
 
-print("Original List:", numbers)
+# print("Original List:", numbers)
 
-print("\n--- Ascending Order ---")
-bubble_sort(numbers.copy(), "ascending")
+# print("\n--- Ascending Order ---")
+# bubble_sort(numbers.copy(), "ascending")
 
-print("\n--- Descending Order ---")
-bubble_sort(numbers.copy(), "descending")
+# print("\n--- Descending Order ---")
+# bubble_sort(numbers.copy(), "descending")
+
+
+
+
+
+# 

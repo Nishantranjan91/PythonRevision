@@ -118,7 +118,6 @@
 
 # result = list(map(
 #     lambda student: {
-#         "name": student["name"],
 #         "total": sum(student["marks"])
 #     },
 #     students

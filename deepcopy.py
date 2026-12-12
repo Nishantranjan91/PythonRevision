@@ -131,27 +131,27 @@
 
 
 # Deep Copy with Shared Nested Objects
-import copy
+# import copy
 
-shared_list = [10, 20, 30]
+# shared_list = [10, 20, 30]
 
-original = {
-    "first": shared_list,
-    "second": shared_list
-}
+# original = {
+#     "first": shared_list,
+#     "second": shared_list
+# }
 
-copied = copy.deepcopy(original)
+# copied = copy.deepcopy(original)
 
-print("Original references:")
-print(original["first"] is original["second"])
+# print("Original references:")
+# print(original["first"] is original["second"])
 
-print("\nCopied references:")
-print(copied["first"] is copied["second"])
+# print("\nCopied references:")
+# print(copied["first"] is copied["second"])
 
-print("\nOriginal and copied:")
-print(original["first"] is copied["first"])
+# print("\nOriginal and copied:")
+# print(original["first"] is copied["first"])
 
-copied["first"][0] = 999
-
-print("\nOriginal:", original)
-print("Copied:", copied)
+# copied["first"][0] = 999
+ 
+# print("\nOriginal:", original)
+# print("Copied:", copied)

@@ -63,20 +63,20 @@
 
 
 # Polymorphism with Different Classes
-class Car:
-    def start(self):
-        print("Car starts with a key")
+# class Car:
+#     def start(self):
+#         print("Car starts with a key")
 
 
-class Bike:
-    def start(self):
-        print("Bike starts with a button")
+# class Bike:
+#     def start(self):
+#         print("Bike starts with a button")
 
 
-class Bus:
-    def start(self):
-        print("Bus starts with a switch")
+# class Bus:
+#     def start(self):
+#         print("Bus starts with a switch")
 
 
-for vehicle in [Car(), Bike(), Bus()]:
-    vehicle.start()
+# for vehicle in [Car(), Bike(), Bus()]:
+#     vehicle.start()
