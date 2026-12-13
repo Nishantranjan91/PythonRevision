@@ -28,8 +28,19 @@
 
 
 # Sort numbers in ascending order
-numbers = [45, 12, 89, 23, 5, 67]
+# numbers = [45, 12, 89, 23, 5, 67]
 
-numbers.sort()
+# numbers.sort()
+
+# print(numbers)
+
+
+
+
+
+# Sort numbers in descending order
+numbers = [10, 50, 20, 80, 30, 60]
+
+numbers.sort(reverse=True)
 
 print(numbers)
