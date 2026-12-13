@@ -49,8 +49,25 @@
 
 
 # Sort strings alphabetically
-names = ["Rahul", "Amit", "Nishant", "Priya", "Deepak"]
+# names = ["Rahul", "Amit", "Nishant", "Priya", "Deepak"]
 
-names.sort()
+# names.sort()
 
-print(names)
+# print(names)
+
+
+
+
+
+# Sort list of tuples
+students = [
+    ("Rahul", 85),
+    ("Amit", 92),
+    ("Nishant", 78),
+    ("Priya", 95),
+    ("Deepak", 88)
+]
+
+students.sort(key=lambda x: x[1])
+
+print(students)
