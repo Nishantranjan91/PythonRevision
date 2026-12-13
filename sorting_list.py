@@ -39,8 +39,18 @@
 
 
 # Sort numbers in descending order
-numbers = [10, 50, 20, 80, 30, 60]
+# numbers = [10, 50, 20, 80, 30, 60]
 
-numbers.sort(reverse=True)
+# numbers.sort(reverse=True)
 
-print(numbers)
+# print(numbers)
+
+
+
+
+# Sort strings alphabetically
+names = ["Rahul", "Amit", "Nishant", "Priya", "Deepak"]
+
+names.sort()
+
+print(names)
