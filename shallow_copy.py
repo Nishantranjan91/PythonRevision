@@ -7,13 +7,29 @@
 
 
 # Modifying the Original Nested List
+# import copy
+
+# original = [[10, 20], [30, 40]]
+
+# copied = copy.copy(original)
+
+# original[0][0] = 100
+
+# print("Original:", original)
+# print("Copied:", copied)
+
+
+
+
+
+# Modifying the Copied Nested List
 import copy
 
-original = [[10, 20], [30, 40]]
+original = [[1, 2], [3, 4]]
 
 copied = copy.copy(original)
 
-original[0][0] = 100
+copied[1].append(5)
 
 print("Original:", original)
 print("Copied:", copied)
