@@ -55,21 +55,44 @@
 
 
 # Shallow Copy with Nested Dictionaries
+# import copy
+
+# original = {
+#     "name": "Nishant",
+#     "marks": {
+#         "Python": 85,
+#         "Java": 90
+#     }
+# }
+
+# copied = copy.copy(original)
+
+# copied["marks"]["Python"] = 95
+
+# copied["name"] = "Rahul"
+
+# print("Original:", original)
+# print("Copied:", copied)
+
+
+
+
+
+# Shallow Copy with a List of Dictionaries
 import copy
 
-original = {
-    "name": "Nishant",
-    "marks": {
-        "Python": 85,
-        "Java": 90
-    }
-}
+original = [
+    {"id": 1, "skills": ["Python", "SQL"]},
+    {"id": 2, "skills": ["Java", "C++"]}
+]
 
 copied = copy.copy(original)
 
-copied["marks"]["Python"] = 95
+copied[0]["skills"].append("Machine Learning")
 
-copied["name"] = "Rahul"
+copied[1]["id"] = 200
+
+copied.append({"id": 3, "skills": ["HTML"]})
 
 print("Original:", original)
 print("Copied:", copied)
