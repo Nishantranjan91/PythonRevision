@@ -39,13 +39,37 @@
 
 
 # Adding a New Element to the Outer List
+# import copy
+
+# original = [[10, 20], [30, 40]]
+
+# copied = copy.copy(original)
+
+# copied.append([50, 60])
+
+# print("Original:", original)
+# print("Copied:", copied)
+
+
+
+
+
+# Shallow Copy with Nested Dictionaries
 import copy
 
-original = [[10, 20], [30, 40]]
+original = {
+    "name": "Nishant",
+    "marks": {
+        "Python": 85,
+        "Java": 90
+    }
+}
 
 copied = copy.copy(original)
 
-copied.append([50, 60])
+copied["marks"]["Python"] = 95
+
+copied["name"] = "Rahul"
 
 print("Original:", original)
 print("Copied:", copied)
