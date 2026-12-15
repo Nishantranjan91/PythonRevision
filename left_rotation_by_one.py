@@ -18,13 +18,23 @@
 
 
 # Using a List
-arr = [1, 2, 3, 4, 5]
+# arr = [1, 2, 3, 4, 5]
 
-first = arr[0]
+# first = arr[0]
 
-for i in range(len(arr) - 1):
-    arr[i] = arr[i + 1]
+# for i in range(len(arr) - 1):
+#     arr[i] = arr[i + 1]
 
-arr[-1] = first
+# arr[-1] = first
+
+# print(arr)
+
+
+
+
+# Using Slicing
+arr = [10, 20, 30, 40, 50]
+
+arr = arr[1:] + arr[:1]
 
 print(arr)
