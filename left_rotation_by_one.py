@@ -6,10 +6,25 @@
 
 
 # left rotation by 2
+# arr = [1, 2, 3, 4, 5]
+
+# n = 2
+
+# result = arr[n:] + arr[:n]
+
+# print(result)
+
+
+
+
+# Using a List
 arr = [1, 2, 3, 4, 5]
 
-n = 2
+first = arr[0]
 
-result = arr[n:] + arr[:n]
+for i in range(len(arr) - 1):
+    arr[i] = arr[i + 1]
 
-print(result)
+arr[-1] = first
+
+print(arr)
