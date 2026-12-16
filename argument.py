@@ -65,7 +65,18 @@
 
 
 # Find the square of a number
-def square(num):
-    print("Square:", num * num)
+# def square(num):
+#     print("Square:", num * num)
 
-square(5)
+# square(5)
+
+
+
+
+
+# Calculate the area of a rectangle
+def rectangle(length, width):
+    area = length * width
+    print("Area:", area)
+
+rectangle(10, 5)
