@@ -75,8 +75,20 @@
 
 
 # Calculate the area of a rectangle
-def rectangle(length, width):
-    area = length * width
-    print("Area:", area)
+# def rectangle(length, width):
+#     area = length * width
+#     print("Area:", area)
 
-rectangle(10, 5)
+# rectangle(10, 5)
+
+
+
+
+# # Check whether a number is even or odd
+def check_number(num):
+    if num % 2 == 0:
+        print("Even Number")
+    else:
+        print("Odd Number")
+
+check_number(7)
