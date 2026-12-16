@@ -56,7 +56,16 @@
 
 
 # Function with two arguments
-def add(a, b):
-    print("Addition:", a + b)
+# def add(a, b):
+#     print("Addition:", a + b)
 
-add(10, 20)
+# add(10, 20)
+
+
+
+
+# Find the square of a number
+def square(num):
+    print("Square:", num * num)
+
+square(5)
