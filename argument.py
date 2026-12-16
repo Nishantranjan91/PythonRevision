@@ -36,8 +36,18 @@
 
 
 # Function with Two Arguments
-def add(a, b):
-    result = a + b
-    print("Sum =", result)
+# def add(a, b):
+#     result = a + b
+#     print("Sum =", result)
 
-add(10, 20)
+# add(10, 20)
+
+
+
+
+
+# Function with one argument
+def add(a, b):  # a and b are parameters
+    print(a + b)
+
+add(10, 20)  # 10 and 20 are arguments
