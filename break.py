@@ -45,11 +45,4 @@ i = 1
 
 
 
-# Check whether a number is even or odd
-def check_number(num):
-    if num % 2 == 0:
-        print("Even Number")
-    else:
-        print("Odd Number")
 
-check_number(7)
