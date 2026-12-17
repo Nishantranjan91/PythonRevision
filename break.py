@@ -82,11 +82,22 @@ for i in range(1, 10):
 
 
 # Password verification
-while True:
-    password = input("Enter password: ")
+# while True:
+#     password = input("Enter password: ")
 
-    if password == "admin123":
-        print("Login successful!")
-        break
+#     if password == "admin123":
+#         print("Login successful!")
+#         break
 
-    print("Incorrect password!")
+#     print("Incorrect password!")
+
+
+
+
+
+# Break in a nested loop
+for i in range(1, 4):
+    for j in range(1, 4):
+        if j == 3:
+            break
+        print(i, j)
