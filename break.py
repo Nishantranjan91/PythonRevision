@@ -70,9 +70,23 @@ for i in range(1, 10):
 
 
 # Searching for an element in a list
-numbers = [10, 20, 30, 40, 50]
+# numbers = [10, 20, 30, 40, 50]
 
-for num in numbers:
-    if num == 30:
-        print("Number found:", num)
+# for num in numbers:
+#     if num == 30:
+#         print("Number found:", num)
+#         break
+
+
+
+
+
+# Password verification
+while True:
+    password = input("Enter password: ")
+
+    if password == "admin123":
+        print("Login successful!")
         break
+
+    print("Incorrect password!")
