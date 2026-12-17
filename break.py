@@ -57,10 +57,22 @@ for i in range(1, 10):
 
 
     # Break in a while loop
-    i = 1
+#     i = 1
 
-while i <= 10:
-    if i == 6:
+# while i <= 10:
+#     if i == 6:
+#         break
+#     print(i)
+#     i += 1
+
+
+
+
+
+# Searching for an element in a list
+numbers = [10, 20, 30, 40, 50]
+
+for num in numbers:
+    if num == 30:
+        print("Number found:", num)
         break
-    print(i)
-    i += 1
