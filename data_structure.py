@@ -271,16 +271,29 @@ colors = ("Red", "Green", "Blue")
 
 
 # Store student marks and calculate the total and average
-marks = [75, 80, 65, 90, 85]
+# marks = [75, 80, 65, 90, 85]
 
-# Print all marks
-print("Student Marks:", marks)
+# # Print all marks
+# print("Student Marks:", marks)
 
-# Calculate total
-total = sum(marks)
+# # Calculate total
+# total = sum(marks)
 
-# Calculate average
-average = total / len(marks)
+# # Calculate average
+# average = total / len(marks)
 
-print("Total Marks:", total)
-print("Average Marks:", average)
+# print("Total Marks:", total)
+# print("Average Marks:", average)
+
+
+
+
+
+
+# Store Fixed Values
+employee = ("Nishant", 101, "Data Analyst", 25000)
+
+print("Name:", employee[0])
+print("ID:", employee[1])
+print("Position:", employee[2])
+print("Salary:", employee[3])
