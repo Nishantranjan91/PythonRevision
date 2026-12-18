@@ -231,36 +231,56 @@ colors = ("Red", "Green", "Blue")
 
 # Graph Traversal using BFS
 
-from collections import deque
+# from collections import deque
 
-graph = {
-    'A': ['B', 'C'],
-    'B': ['D', 'E'],
-    'C': ['F'],
-    'D': [],
-    'E': ['F'],
-    'F': []
-}
-
-
-def bfs(graph, start):
-
-    visited = set()
-    queue = deque([start])
-
-    visited.add(start)
-
-    while queue:
-
-        node = queue.popleft()
-
-        print(node, end=" ")
-
-        for neighbor in graph[node]:
-
-            if neighbor not in visited:
-                visited.add(neighbor)
-                queue.append(neighbor)
+# graph = {
+#     'A': ['B', 'C'],
+#     'B': ['D', 'E'],
+#     'C': ['F'],
+#     'D': [],
+#     'E': ['F'],
+#     'F': []
+# }
 
 
-bfs(graph, 'A')
+# def bfs(graph, start):
+
+#     visited = set()
+#     queue = deque([start])
+
+#     visited.add(start)
+
+#     while queue:
+
+#         node = queue.popleft()
+
+#         print(node, end=" ")
+
+#         for neighbor in graph[node]:
+
+#             if neighbor not in visited:
+#                 visited.add(neighbor)
+#                 queue.append(neighbor)
+
+
+# bfs(graph, 'A')
+
+
+
+
+
+
+# Store student marks and calculate the total and average
+marks = [75, 80, 65, 90, 85]
+
+# Print all marks
+print("Student Marks:", marks)
+
+# Calculate total
+total = sum(marks)
+
+# Calculate average
+average = total / len(marks)
+
+print("Total Marks:", total)
+print("Average Marks:", average)
