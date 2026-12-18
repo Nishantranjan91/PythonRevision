@@ -291,9 +291,34 @@ colors = ("Red", "Green", "Blue")
 
 
 # Store Fixed Values
-employee = ("Nishant", 101, "Data Analyst", 25000)
+# employee = ("Nishant", 101, "Data Analyst", 25000)
 
-print("Name:", employee[0])
-print("ID:", employee[1])
-print("Position:", employee[2])
-print("Salary:", employee[3])
+# print("Name:", employee[0])
+# print("ID:", employee[1])
+# print("Position:", employee[2])
+# print("Salary:", employee[3])
+
+
+
+
+
+# Store Data in Key-Value Pairs
+student = {
+    "name": "Nishant",
+    "age": 22,
+    "python": 85,
+    "sql": 90,
+    "power_bi": 80
+}
+
+print("Student Name:", student["name"])
+print("Age:", student["age"])
+
+total = (
+    student["python"] +
+    student["sql"] +
+    student["power_bi"]
+)
+
+print("Total Marks:", total)
+print("Average:", total / 3)
