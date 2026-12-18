@@ -303,22 +303,34 @@ colors = ("Red", "Green", "Blue")
 
 
 # Store Data in Key-Value Pairs
-student = {
-    "name": "Nishant",
-    "age": 22,
-    "python": 85,
-    "sql": 90,
-    "power_bi": 80
-}
+# student = {
+#     "name": "Nishant",
+#     "age": 22,
+#     "python": 85,
+#     "sql": 90,
+#     "power_bi": 80
+# }
 
-print("Student Name:", student["name"])
-print("Age:", student["age"])
+# print("Student Name:", student["name"])
+# print("Age:", student["age"])
 
-total = (
-    student["python"] +
-    student["sql"] +
-    student["power_bi"]
-)
+# total = (
+#     student["python"] +
+#     student["sql"] +
+#     student["power_bi"]
+# )
 
-print("Total Marks:", total)
-print("Average:", total / 3)
+# print("Total Marks:", total)
+# print("Average:", total / 3)
+
+
+
+
+
+# Store Unique Values
+numbers = [10, 20, 10, 30, 40, 20, 50, 30]
+
+unique_numbers = set(numbers)
+
+print("Original List:", numbers)
+print("Unique Numbers:", unique_numbers)
