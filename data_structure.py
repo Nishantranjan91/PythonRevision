@@ -328,9 +328,32 @@ colors = ("Red", "Green", "Blue")
 
 
 # Store Unique Values
-numbers = [10, 20, 10, 30, 40, 20, 50, 30]
+# numbers = [10, 20, 10, 30, 40, 20, 50, 30]
 
-unique_numbers = set(numbers)
+# unique_numbers = set(numbers)
 
-print("Original List:", numbers)
-print("Unique Numbers:", unique_numbers)
+# print("Original List:", numbers)
+# print("Unique Numbers:", unique_numbers)
+
+
+
+
+
+# Last In, First Out
+stack = []
+
+# PUSH: Add elements
+stack.append(10)
+stack.append(20)
+stack.append(30)
+
+print("Stack:", stack)
+
+# POP: Remove last element
+removed = stack.pop()
+
+print("Removed Element:", removed)
+print("Updated Stack:", stack)
+
+# PEEK: View top element
+print("Top Element:", stack[-1])
