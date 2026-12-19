@@ -59,13 +59,29 @@
 
 
 # Generator to generate even numbers
-def even_numbers(limit):
-    for i in range(2, limit + 1, 2):
-        yield i
+# def even_numbers(limit):
+#     for i in range(2, limit + 1, 2):
+#         yield i
 
 
-# Calling generator
-result = even_numbers(10)
+# # Calling generator
+# result = even_numbers(10)
 
-for num in result:
-    print(num)
+# for num in result:
+#     print(num)
+
+
+
+
+# Generate even numbers
+
+def even_numbers():
+    for num in range(1, 21):
+        if num % 2 == 0:
+            yield num
+
+
+result = even_numbers()
+
+for number in result:
+    print(number)
