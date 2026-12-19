@@ -75,13 +75,28 @@
 
 # Generate even numbers
 
-def even_numbers():
-    for num in range(1, 21):
-        if num % 2 == 0:
-            yield num
+# def even_numbers():
+#     for num in range(1, 21):
+#         if num % 2 == 0:
+#             yield num
 
 
-result = even_numbers()
+# result = even_numbers()
 
-for number in result:
-    print(number)
+# for number in result:
+#     print(number)
+
+
+
+
+# Generate squares of numbers
+
+def square_generator(n):
+    for num in range(1, n + 1):
+        yield num ** 2
+
+
+squares = square_generator(10)
+
+for value in squares:
+    print(value)
