@@ -91,12 +91,31 @@
 
 # Generate squares of numbers
 
-def square_generator(n):
-    for num in range(1, n + 1):
-        yield num ** 2
+# def square_generator(n):
+#     for num in range(1, n + 1):
+#         yield num ** 2
 
 
-squares = square_generator(10)
+# squares = square_generator(10)
 
-for value in squares:
-    print(value)
+# for value in squares:
+#     print(value)
+
+
+
+
+# Fibonacci series using a generator
+
+def fibonacci(n):
+    a, b = 0, 1
+
+    for i in range(n):
+        yield a
+        a, b = b, a + b
+
+
+result = fibonacci(10)
+
+for num in result:
+    print(num)
+
