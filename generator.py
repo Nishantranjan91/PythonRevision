@@ -106,16 +106,53 @@
 
 # Fibonacci series using a generator
 
-def fibonacci(n):
-    a, b = 0, 1
+# def fibonacci(n):
+#     a, b = 0, 1
 
-    for i in range(n):
-        yield a
-        a, b = b, a + b
+#     for i in range(n):
+#         yield a
+#         a, b = b, a + b
 
 
-result = fibonacci(10)
+# result = fibonacci(10)
 
-for num in result:
-    print(num)
+# for num in result:
+#     print(num)
+
+
+
+
+
+# Generator pipeline
+
+numbers = [2, 5, 8, 10, 12, 15, 20, 25]
+
+
+def get_even(nums):
+    for num in nums:
+        if num % 2 == 0:
+            yield num
+
+
+def get_squares(nums):
+    for num in nums:
+        yield num ** 2
+
+
+def greater_than_50(nums):
+    for num in nums:
+        if num > 50:
+            yield num
+
+
+# Generator pipeline
+
+step1 = get_even(numbers)
+step2 = get_squares(step1)
+step3 = greater_than_50(step2)
+
+for result in step3:
+    print(result)
+
+
 
