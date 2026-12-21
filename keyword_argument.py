@@ -98,34 +98,45 @@
 
 
 # Shopping Discount Calculator
-def shopping_bill(name, price, quantity, discount):
+# def shopping_bill(name, price, quantity, discount):
 
+#     total = price * quantity
+
+#     discount_amount = total * discount / 100
+
+#     final_bill = total - discount_amount
+
+#     print("Customer:", name)
+#     print("Total Amount:", total)
+#     print("Discount:", discount, "%")
+#     print("Discount Amount:", discount_amount)
+#     print("Final Bill:", final_bill)
+
+
+# shopping_bill(
+#     name="Nishant",
+#     price=2000,
+#     quantity=3,
+#     discount=10
+# )
+
+
+
+
+# # Student Information
+# def student(name, age):
+#     print("Name:", name)
+#     print("Age:", age)
+
+# student(name="Nishant", age=22)
+
+
+
+
+
+# Calculate Total
+def calculate_total(price, quantity):
     total = price * quantity
-
-    discount_amount = total * discount / 100
-
-    final_bill = total - discount_amount
-
-    print("Customer:", name)
     print("Total Amount:", total)
-    print("Discount:", discount, "%")
-    print("Discount Amount:", discount_amount)
-    print("Final Bill:", final_bill)
 
-
-shopping_bill(
-    name="Nishant",
-    price=2000,
-    quantity=3,
-    discount=10
-)
-
-
-
-
-# Student Information
-def student(name, age):
-    print("Name:", name)
-    print("Age:", age)
-
-student(name="Nishant", age=22)
+calculate_total(quantity=5, price=100)
