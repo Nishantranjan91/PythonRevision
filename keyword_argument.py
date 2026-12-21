@@ -135,8 +135,24 @@
 
 
 # Calculate Total
-def calculate_total(price, quantity):
-    total = price * quantity
-    print("Total Amount:", total)
+# def calculate_total(price, quantity):
+#     total = price * quantity
+#     print("Total Amount:", total)
 
-calculate_total(quantity=5, price=100)
+# calculate_total(quantity=5, price=100)
+
+
+
+
+
+# Employee Details
+def employee(name, salary, department):
+    print("Employee Name:", name)
+    print("Salary:", salary)
+    print("Department:", department)
+
+employee(
+    department="IT",
+    name="Rahul",
+    salary=35000
+)
