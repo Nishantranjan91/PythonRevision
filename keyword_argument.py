@@ -119,3 +119,13 @@ shopping_bill(
     quantity=3,
     discount=10
 )
+
+
+
+
+# Student Information
+def student(name, age):
+    print("Name:", name)
+    print("Age:", age)
+
+student(name="Nishant", age=22)
