@@ -74,18 +74,45 @@ print(file.read())
 # Add New Employee Records
 # Adding new employee records
 
-file = open("employees.txt", "a")
+# file = open("employees.txt", "a")
 
-file.write("101, Rahul, Developer\n")
-file.write("102, Amit, Tester\n")
-file.write("103, Neha, Designer\n")
+# file.write("101, Rahul, Developer\n")
+# file.write("102, Amit, Tester\n")
+# file.write("103, Neha, Designer\n")
 
-file.close()
+# file.close()
 
-# Displaying all employee records
+# # Displaying all employee records
 
-file = open("employees.txt", "r")
+# file = open("employees.txt", "r")
 
-print(file.read())
+# print(file.read())
 
-file.close()
+# file.close()
+
+
+
+
+
+# Count Words, Lines and Characters in a File
+# Creating a sample file
+
+with open("data.txt", "w") as file:
+    file.write("Python is easy to learn.\n")
+    file.write("File handling is interesting.\n")
+    file.write("Python is powerful.")
+
+# Reading the file
+
+with open("data.txt", "r") as file:
+    content = file.read()
+
+# Counting words, lines and characters
+
+words = content.split()
+lines = content.splitlines()
+characters = len(content)
+
+print("Total Words:", len(words))
+print("Total Lines:", len(lines))
+print("Total Characters:", characters)
