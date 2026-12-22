@@ -1,0 +1,4 @@
+Python is a programming language.
+Java is also a programming language.
+Python is used in data science.
+HTML is used to create web pages.
