@@ -40,3 +40,29 @@ print(file.read())
 
 # with open("prime.py",'r') as fs:
 #     print(fs.read())
+
+
+
+
+
+# Record Management
+# Writing student records into a file
+
+file = open("students.txt", "w")
+
+file.write("Rahul,85\n")
+file.write("Amit,90\n")
+file.write("Neha,95\n")
+
+file.close()
+
+# Reading student records
+
+file = open("students.txt", "r")
+
+data = file.read()
+
+print("Student Records:")
+print(data)
+
+file.close()
