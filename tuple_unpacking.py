@@ -74,6 +74,21 @@ student = ("Nishant", 22, "B.Tech")
 # Tuple unpacking
 name, age, course = student
 
-print("Name:", name)
-print("Age:", age)
-print("Course:", course)
+# print("Name:", name)
+# print("Age:", age)
+# print("Course:", course)
+
+
+
+
+
+# Swapping Two Variables
+# Creating two variables
+a = 10
+b = 20
+
+# Swapping using tuple unpacking
+a, b = b, a
+
+print("Value of a:", a)
+print("Value of b:", b)
