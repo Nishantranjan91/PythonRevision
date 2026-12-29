@@ -79,11 +79,22 @@ c = int(input("provide your numbers:-"))
 
 
 # ivision by Zero
-try:
-    a = 10
-    b = 0
-    result = a / b
-    print("Result:", result)
+# try:
+#     a = 10
+#     b = 0
+#     result = a / b
+#     print("Result:", result)
 
-except ZeroDivisionError:
-    print("Error: Cannot divide by zero!")
+# except ZeroDivisionError:
+#     print("Error: Cannot divide by zero!")
+
+
+
+
+# Invalid Input
+try:
+    num = int(input("Enter a number: "))
+    print("Your number is:", num)
+
+except ValueError:
+    print("Error: Please enter a valid number!")
