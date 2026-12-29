@@ -67,10 +67,23 @@ c = int(input("provide your numbers:-"))
 
 
 
+# try:
+#     age = int(input("Enter age:"))
+#     if age < 18:
+#         raise Exception("You must be 18+")
+#     print("access granted")
+# except Exception as e:
+#     print("Error:", e)
+
+
+
+
+# ivision by Zero
 try:
-    age = int(input("Enter age:"))
-    if age < 18:
-        raise Exception("You must be 18+")
-    print("access granted")
-except Exception as e:
-    print("Error:", e)
+    a = 10
+    b = 0
+    result = a / b
+    print("Result:", result)
+
+except ZeroDivisionError:
+    print("Error: Cannot divide by zero!")
