@@ -56,10 +56,24 @@
 
 
 # Tuple Unpacking Using * (Asterisk)
-numbers = (10, 20, 30, 40, 50)
+# numbers = (10, 20, 30, 40, 50)
 
-a, *b, c = numbers
+# a, *b, c = numbers
 
-print("a =", a)
-print("b =", b)
-print("c =", c)
+# print("a =", a)
+# print("b =", b)
+# print("c =", c)
+
+
+
+
+# Basic Tuple Unpacking
+# Creating a tuple
+student = ("Nishant", 22, "B.Tech")
+
+# Tuple unpacking
+name, age, course = student
+
+print("Name:", name)
+print("Age:", age)
+print("Course:", course)
