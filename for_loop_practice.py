@@ -7,6 +7,14 @@
 
 
 
-rang = range(1,11,1)
-for i in rang:
-    print("I am Nishant Ranjan")
+# rang = range(1,11,1)
+# for i in rang:
+#     print("I am Nishant Ranjan")
+
+
+
+
+# print 10 to 40
+a = range(10,41,1)
+for i in a:
+    print(i)
