@@ -15,6 +15,14 @@
 
 
 # print 10 to 40
-a = range(10,41,1)
+# a = range(10,41,1)
+# for i in a:
+#     print(i)
+
+
+
+
+# print -10 to 20
+a = range(-10,21,1)
 for i in a:
     print(i)
